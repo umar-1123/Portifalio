@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Creative Developer</title>
+    <meta name="description" content="Portfolio of a creative web developer using modern technologies.">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background Elements -->
+    <div class="bg-gradient-1"></div>
+    <div class="bg-gradient-2"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">Portfo<span class="highlight">lio.</span></a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Bosh Sahifa</a></li>
+                <li><a href="#about">Haqimda</a></li>
+                <li><a href="#services">Xizmatlar</a></li>
+                <li><a href="#skills">Ko'nikmalar</a></li>
+                <li><a href="#projects">Loyihalar</a></li>
+                <lnai><a href="#contact">Bog'lanish</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <span class="close-menu"><i class="fas fa-times"></i></span>
+        <ul class="mobile-nav-links">
+            <li><a href="#home">Bosh Sahifa</a></li>
+            <li><a href="#about">Haqimda</a></li>
+            <li><a href="#services">Xizmatlar</a></li>
+            <li><a href="#skills">Ko'nikmalar</a></li>
+            <li><a href="#projects">Loyihalar</a></li>
+            <li><a href="#contact">Bog'lanish</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero text-center">
+        <div class="container hero-container">
+            <div class="hero-content fade-in-up">
+                <span class="subtitle">Mening dunyoyimga xush kelibsiz</span>
+                <h1 class="hero-title">Raqamli <br> <span class="text-gradient">Tajribalar Yaratish</span></h1>
+                <p class="hero-desc">Men ishtiyoqli Front-End Dasturchi va UI Dizaynerman. Men har qanday qurilmada
+                    ajoyib ko'rinadigan, responsiv, qulay va yuqori samarali veb-saytlar yaratishga ixtisoslashganman.
+                </p>
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn btn-primary">Ishlarimni Ko'rish</a>
+                    <a href="#contact" class="btn btn-outline">Bog'lanish</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <h2 class="section-title text-center fade-in-on-scroll">Men <span class="highlight">Haqimda</span></h2>
+            <div class="about-grid">
+                <div class="about-card fade-in-on-scroll delay-1">
+                    <div class="icon-box">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <h3>Mening Yo'lim</h3>
+                    <p>Men 3 yil oldin dasturlashni boshladim va shundan beri veb-dasturlashning ijodiy jarayoniga oshiq
+                        bo'ldim. Zamondan ortda qolmaslik uchun doimo yangi texnologiyalarni o'rganib boraman.</p>
+                </div>
+                <div class="about-card fade-in-on-scroll delay-2">
+                    <div class="icon-box">
+                        <i class="fas fa-layer-group"></i>
+                    </div>
+                    <h3>Dizayn Falsafasi</h3>
+                    <p>Menimcha, yaxshi dizayn ko'rinmas bo'lishi kerak. U intuitiv, qulay va yoqimli bo'lishi lozim.
+                        Mening maqsadim - foydalanuvchilar ishlashni yaxshi ko'radigan interfeyslar yaratish.</p>
+                </div>
+                <div class="about-card fade-in-on-scroll delay-3">
+                    <div class="icon-box">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Texnik Yo'nalish</h3>
+                    <p>Mening tajribam React ekotizimi, zamonaviy CSS va ishlash tezligini optimallashtirishga
+                        qaratilgan. Men toza va kengaytirib bo'ladigan kod yozaman.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section (NEW) -->
+    <section id="services" class="section services">
+        <div class="container">
+            <h2 class="section-title text-center fade-in-on-scroll">Mening <span class="highlight">Xizmatlarim</span>
+            </h2>
+            <div class="about-grid">
+                <div class="about-card fade-in-on-scroll">
+                    <div class="icon-box"><i class="fas fa-laptop-code"></i></div>
+                    <h3>Veb Dasturlash</h3>
+                    <p>HTML, CSS, JavaScript va React kabi zamonaviy texnologiyalardan foydalangan holda responsiv
+                        veb-saytlar yaratish.</p>
+                </div>
+                <div class="about-card fade-in-on-scroll delay-1">
+                    <div class="icon-box"><i class="fas fa-paint-brush"></i></div>
+                    <h3>UI/UX Dizayn</h3>
+                    <p>Ko'zga yoqimli va foydalanish uchun qulay interfeyslarni loyihalash. Prototip yaratish va dizayn
+                        tizimlarini ishlab chiqish.</p>
+                </div>
+                <div class="about-card fade-in-on-scroll delay-2">
+                    <div class="icon-box"><i class="fas fa-search"></i></div>
+                    <h3>SEO Optimizatsiya</h3>
+                    <p>Qidiruv tizimlarida sayt ko'rinishini yaxshilash, organik trafikni oshirish va reytingni
+                        ko'tarish.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills">
+        <div class="container">
+            <h2 class="section-title text-center fade-in-on-scroll">Mening <span class="highlight">Ko'nikmalarim</span>
+            </h2>
+            <div class="skills-wrapper">
+                <!-- Tech Stack Tags/Icons -->
+                <div class="skill-tag fade-in-on-scroll">HTML5</div>
+                <div class="skill-tag fade-in-on-scroll">CSS3</div>
+                <div class="skill-tag fade-in-on-scroll">JavaScript</div>
+                <div class="skill-tag fade-in-on-scroll">React</div>
+                <div class="skill-tag fade-in-on-scroll">Node.js</div>
+                <div class="skill-tag fade-in-on-scroll">UI/UX</div>
+                <div class="skill-tag fade-in-on-scroll">Git</div>
+                <div class="skill-tag fade-in-on-scroll">Responsive Design</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects">
+        <div class="container">
+            <h2 class="section-title text-center fade-in-on-scroll">Tanlangan <span class="highlight">Loyihalar</span>
+            </h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card fade-in-on-scroll">
+                    <div class="project-image">
+                        <div class="placeholder-img color-1"></div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Luxe E-Commerce</h3>
+                        <p>Real vaqt rejimida ishlaydigan savatcha, xavfsiz to'lov tizimi va ombor boshqaruvi uchun CMS
+                            paneliga ega premium onlayn do'kon.</p>
+                        <div class="project-links">
+                            <a href="#" class="link-btn"><i class="fab fa-github"></i> Kod</a>
+                            <a href="#" class="link-btn"><i class="fas fa-external-link-alt"></i> Demo</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card fade-in-on-scroll delay-1">
+                    <div class="project-image">
+                        <div class="placeholder-img color-2"></div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Ijtimoiy Tarmoq</h3>
+                        <p>Tungi rejimni qo'llab-quvvatlaydigan, responsiv ijtimoiy media platformasi kontseptsiya
+                            dizayni.</p>
+                        <div class="project-links">
+                            <a href="#" class="link-btn"><i class="fab fa-github"></i> Kod</a>
+                            <a href="#" class="link-btn"><i class="fas fa-external-link-alt"></i> Demo</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="project-card fade-in-on-scroll delay-2">
+                    <div class="project-image">
+                        <div class="placeholder-img color-3"></div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Shaxsiy Moliya Tracker</h3>
+                        <p>Interaktiv diagrammalar va hisobotlar bilan shaxsiy xarajatlarni kuzatib borish uchun ilova.
+                        </p>
+                        <div class="project-links">
+                            <a href="#" class="link-btn"><i class="fab fa-github"></i> Kod</a>
+                            <a href="#" class="link-btn"><i class="fas fa-external-link-alt"></i> Demo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2 class="section-title text-center fade-in-on-scroll">Men Bilan <span class="highlight">Bog'laning</span>
+            </h2>
+            <div class="contact-content fade-in-on-scroll">
+                <p class="contact-text text-center">Biror loyiha bormi? Men bilan bog'laning va keling, birgalikda
+                    ajoyib narsa yarataylik.</p>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Ismingiz" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email Manzilingiz" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Xabaringiz..." rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Xabar Yuborish</button>
+                </form>
+                <div class="contact-info text-center" style="margin-top: 40px;">
+                    <p><strong>Email:</strong> contact@example.com</p>
+                    <p><strong>Telefon:</strong> +123 456 7890</p>
+                </div>
+                <div class="social-links text-center">
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer text-center">
+        <p>&copy; 2025 Creative Developer. Barcha huquqlar himoyalangan.</p>
+    </footer>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
